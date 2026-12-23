@@ -4,7 +4,7 @@ SECP1513 Technology and Information System, Semester 1 2026/2027, UTM
 
 Group 3's poster on the talk "From Developer to CEO: The Perfect Blend of Technology and Business".
 
-![Group 3 poster](poster/industry-talk-1-poster.jpg)
+![Group 3 poster](industry-talk-1-poster.webp)
 
 ## Group members
 
